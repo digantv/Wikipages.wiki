@@ -78,6 +78,6 @@ Apache TomEE (Tomcat with Enterprise Edition) extends Tomcat's capabilities by a
   
 - **Java EE Connector Architecture (JCA)**: Enables integration with enterprise information systems (EIS) like databases and messaging systems.
 
-## Integration with Spring Boot
+### Integration with Spring Boot
 
 Apache Tomcat is commonly used as an embedded servlet container within Spring Boot applications. Spring Boot simplifies the configuration and deployment of Java applications, including web applications, by providing defaults and auto-configurations that integrate seamlessly with Tomcat. This integration allows developers to focus more on application logic and less on infrastructure setup, making Tomcat a preferred choice for deploying Spring-based microservices and web applications.
