@@ -7,6 +7,7 @@
 | **Use Case**               | Useful for backing up Docker images and transferring them between environments. | Useful for sharing a container's filesystem snapshot without Docker-specific metadata. |
 | **Additional Notes**       | Preserves all image layers and metadata intact. | Exports only the filesystem contents, excluding Docker runtime configuration. |
 
+
 ### Docker Image Rm vs Docker Image Prune
 
 | Command Pair               | Docker Image Rm                  | Docker Image Prune              |
@@ -25,6 +26,7 @@
 | **Use Case**               | Allows the container to shut down gracefully, allowing processes to clean up. | Terminates the container abruptly, useful when immediate termination is necessary. |
 | **Additional Notes**       | Sends a `SIGTERM` signal to the container's main process. | Sends a `SIGKILL` signal to forcefully terminate all processes in the container. |
 
+
 ### Docker Container Pause vs Docker Container Stop
 
 | Command Pair               | Docker Container Pause           | Docker Container Stop           |
@@ -33,6 +35,7 @@
 | **Command Example**        | `docker container pause container_id` | `docker container stop container_id` |
 | **Use Case**               | Temporarily suspends container processes without terminating them. | Halts all container processes, allowing for further management or cleanup. |
 | **Additional Notes**       | Container remains in a paused state until resumed or stopped. | Initiates a graceful shutdown by first sending a `SIGTERM` signal. |
+
 
 ### Docker Container Unpause vs Docker Container Start
 
